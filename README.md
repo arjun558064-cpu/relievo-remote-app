@@ -24,17 +24,23 @@ flowchart LR
   HUB <--> RL["Relievo in Revit · AutoCAD · Rhino · Tekla"]
 ```
 
-## What works today
+## On my phone today
 
 | Feature | What you get |
 |---|---|
-| **Live screen** | the laptop's screen on the phone, with touch; it starts from the tap and keeps the phone awake on the pocket link |
-| **Open a program** | "open revit 2025" typed on the phone runs on the laptop with no AI and no tokens |
+| **Live screen** | the laptop's screen on the phone, with touch |
 | **Ask tab** | the agent's chat for the program you picked, on the phone |
+
+## Built, in the next build
+
+| Feature | What you get |
+|---|---|
+| **Open a program** | "open revit 2025" typed on the phone runs on the laptop with no AI and no tokens |
 | **Streamer mode** | the live screen and the laptop's chat side by side |
 | **Before / after** | two stills for every step the agent takes, read-only, 0 tokens |
 | **Notices** | a bell when a program is waiting on a box on the laptop, with a count over the live picture |
-| **Phone tools** | 15 tools; the screen is handed to one AI at a time, with an injection guard and undo |
+| **Phone tools** | the phone becomes a tool too: place a call, send a text, run an adb-power shell through Shizuku; the screen is handed to one AI at a time |
+| **Injection guard** | words read from the phone that try to give the AI orders are marked, and shown to you on the approval notice |
 
 **Not yet:** push alerts end to end, "open all", and the public release.
 
@@ -43,7 +49,7 @@ flowchart LR
 - the engine restarts itself if it stops, and says which build is running
 - honest labels: an unbuilt part says *Coming soon* instead of pretending
 - every step of a chat's journey to the phone is logged, so a delay can be found, not guessed
-- 211 commits, tests on the app, the engine and the Hub
+- 634 code files (151 of them tests) across the app, the Rust engine and the Hub
 
 ## Part of Relievo
 
